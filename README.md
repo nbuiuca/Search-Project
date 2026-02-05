@@ -16,5 +16,4 @@ Practice collaborative software development using Git & GitHub
 
 Collect, analyze, and present experimental data
 
-Contents:
-- **Search_Project.md** - Contains the specifications for the project.
+
